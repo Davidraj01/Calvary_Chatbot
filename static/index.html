@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#720b25">
+  <title>Mercy AI — Ministry Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/widget-only.css">
+</head>
+<body>
+  <section class="panel" id="panel" aria-label="Mercy AI chat" aria-hidden="true">
+    <header class="head">
+      <div class="head-brand">
+        <img src="/static/assets/calvary-avatar.png" alt="">
+        <div><h2>Mercy AI</h2><p>Faith · Prayer · Hope</p></div>
+      </div>
+      <div class="controls">
+        <button id="minimize" aria-label="Minimize"><span></span></button>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+    </header>
+    <div class="content">
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="row assistant">
+          <img class="avatar" src="/static/assets/calvary-avatar.png" alt="">
+          <div class="stack">
+            <div class="bubble">Hello! Welcome to Compassionate Love of Calvary Ministries.<br>How may I support you today?</div>
+            <time></time>
+          </div>
+        </div>
+        <div class="row assistant">
+          <img class="avatar" src="/static/assets/calvary-avatar.png" alt="">
+          <div class="stack">
+            <div class="bubble">I can help you explore Bible study, prayer guidance, ministry information, and ways to connect.</div>
+            <time></time>
+          </div>
+        </div>
+      </div>
+      <div class="quick" id="quick">
+        <button data-prompt="Tell me about Bible study.">Bible Study</button>
+        <button data-prompt="How can I share a prayer request?">Prayer Request</button>
+        <button data-prompt="Where can I find current service times?">Service Times</button>
+        <button data-prompt="How can I find upcoming church events?">Church Events</button>
+        <button data-prompt="How can I contact the ministry?">Contact Ministry</button>
+      </div>
+      <form class="composer" id="form">
+        <input id="input" maxlength="2000" autocomplete="off" placeholder="Type your message..." aria-label="Type your message">
+        <button class="send" type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24"><path d="M21.5 2.8 3.2 10.1c-1.1.4-1 2 .1 2.3l6.8 2.1 2.1 6.8c.3 1.1 1.9 1.2 2.3.1l7.3-18.3c.3-.8-.5-1.6-1.3-1.3ZM11.3 13l7-7-5.2 8.9-.8 2.6-1-3.4-3.4-1 2.6-.8Z"/></svg>
+        </button>
+      </form>
+      <p class="privacy"><a href="http://www.freebiblesindia.in" target="_blank" rel="noopener noreferrer">Tamil: FreeBiblesIndia (CC BY-SA 4.0)</a> · <a href="https://ebible.org/find/details.php?id=engwebp" target="_blank" rel="noopener noreferrer">English: WEB public domain</a><br>For personal or urgent pastoral care, please contact the ministry directly.</p>
+    </div>
+  </section>
+  <div class="launcher-wrap" id="launcherWrap">
+    <div class="tooltip" id="tooltip">Chat with us</div>
+    <button class="launcher" id="launcher" aria-label="Open Mercy AI" aria-expanded="false">
+      <img src="/static/assets/calvary-chat-launcher.png" alt="">
+      <span class="ring"></span><span class="dot"></span>
+    </button>
+  </div>
+  <script src="/static/chat.js" defer></script>
+</body>
+</html>

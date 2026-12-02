@@ -1,0 +1,91 @@
+html,
+body {
+  background: transparent !important;
+  overflow: hidden;
+}
+
+.backdrop {
+  display: none;
+}
+
+.head-brand img,
+.avatar {
+  border-radius: 50%;
+}
+
+:root {
+  --wine: #0b1d33;
+  --gold: #d9b746;
+}
+
+.head {
+  background: linear-gradient(115deg, #102b48, #07172b);
+  border-bottom-color: #d9b746;
+}
+
+.head-brand p {
+  color: #f0d36b;
+}
+
+.row.user .bubble {
+  background: linear-gradient(135deg, #173b60, #091a2e);
+}
+
+.quick button {
+  border-color: #c9a83b;
+  color: #0b1d33;
+}
+
+.quick button:hover {
+  background: #d9b746;
+  color: #07172b;
+}
+
+.composer:focus-within {
+  border-color: #c9a83b;
+  box-shadow: 0 0 0 3px #d9b74630;
+}
+
+.send {
+  background: #d9b746;
+}
+
+.send:hover {
+  background: #f0d36b;
+}
+
+.send svg {
+  fill: #0b1d33;
+}
+
+.launcher {
+  border-color: #d9b746;
+  background: transparent;
+  padding: 0;
+  box-shadow: 0 0 0 5px #d9b74626, 0 0 30px #d9b74673;
+}
+
+.launcher img {
+  border-radius: 0;
+}
+
+.ring {
+  border-color: #f0d36bbf;
+}
+
+.dot {
+  background: #f0d36b;
+  border-color: #0b1d33;
+}
+
+.tooltip {
+  background: #0b1d33;
+}
+
+.tooltip:after {
+  border-color: #0b1d33 transparent transparent;
+}
+
+.typing i {
+  background: #c9a83b;
+}

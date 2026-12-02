@@ -1,0 +1,259 @@
+{
+  "ministry_name": "Compassionate Love of Calvary Ministries",
+  "common_name": "Love of Calvary Ministries",
+  "official_website": "https://www.loveofcalvary.org/",
+  "contact": {
+    "email": "contact@loveofcalvary.org",
+    "phone": "+91-8248373375",
+    "phone_display": "+91 82483 73375",
+    "address": "Chengalpattu, Tamil Nadu 603001, India",
+    "street_address_schema": "123 Church Street",
+    "address_note": "The official website's general location is Chengalpattu, Tamil Nadu 603001, India. The street address '123 Church Street' appears in its website schema; verify it directly with the ministry before giving it as a confirmed street address.",
+    "facebook": "https://www.facebook.com/loveofcalvary",
+    "instagram": "https://www.instagram.com/loveofcalvary",
+    "youtube": "https://www.youtube.com/channel/UCexample",
+    "twitter": "https://twitter.com/chengalpattu"
+  },
+  "location": {
+    "locality": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "postal_code": "603001",
+    "country": "India",
+    "coordinates": {
+      "latitude": 12.5704,
+      "longitude": 79.8425
+    },
+    "coordinate_note": "The coordinates appear in the official website's church schema; confirm the exact location before travel."
+  },
+  "schedule": {
+    "sunday_morning_worship": "9:00 AM",
+    "sunday_evening_fellowship": "6:00 PM",
+    "published_weekday_opening_hours": "Monday-Friday 8:00 AM-6:00 PM",
+    "published_saturday_opening_hours": "Saturday 9:00 AM-4:00 PM",
+    "published_sunday_opening_hours": "Sunday 7:00 AM-1:00 PM",
+    "schedule_note": "The homepage and FAQ publish Sunday worship at 9:00 AM and evening fellowship at 6:00 PM. The local business schema lists broader opening hours. Confirm the current schedule through the ministry before visiting."
+  },
+  "about": {
+    "description": "A Christ-centered Christian ministry and church in Chengalpattu, Tamil Nadu, committed to sharing God's love, strengthening faith, bringing living hope, and serving individuals and families through the message of Jesus Christ.",
+    "mission": "Encourage faith, share biblical truth, inspire love, compassion, and justice, promote spiritual growth, and put faith into action through prayer, fellowship, teaching, and community service.",
+    "core_pillars": [
+      "Faith and prayer: deepening relationship with Christ through biblical truth, daily prayer intercession, and spiritual discipleship.",
+      "Compassionate love: serving individuals and families with Christ-centered care, kindness, and pastoral guidance.",
+      "Living hope: bringing restoration and hope to weary hearts and communities through the Gospel.",
+      "Active community service: serving the needy, meeting practical needs, and supporting charity outreach across Tamil Nadu."
+    ],
+    "values": [
+      "Faith",
+      "Prayer",
+      "Love",
+      "Forgiveness",
+      "Compassion",
+      "Justice",
+      "Hope",
+      "Spiritual growth",
+      "Christian fellowship",
+      "Godly character",
+      "Biblical wisdom"
+    ]
+  },
+  "ministries": [
+    "Youth ministry",
+    "Women's ministry",
+    "Children's ministry",
+    "Bible teaching and Christian Bible lessons",
+    "Bible study and Scripture reading",
+    "Prayer and intercession",
+    "Community outreach",
+    "Christian worship and praise",
+    "Christian sermons",
+    "Daily Christian devotionals",
+    "Spiritual discipleship",
+    "Christian fellowship",
+    "Gospel outreach",
+    "Community service and charity outreach",
+    "Support for individuals and families",
+    "Pastoral guidance"
+  ],
+  "website_sections": [
+    {"name": "Home", "url": "https://www.loveofcalvary.org/"},
+    {"name": "About", "url": "https://www.loveofcalvary.org/about"},
+    {"name": "Ministries", "url": "https://www.loveofcalvary.org/ministries"},
+    {"name": "Bible", "url": "https://www.loveofcalvary.org/bible"},
+    {"name": "Study", "url": "https://www.loveofcalvary.org/study"},
+    {"name": "Devotional", "url": "https://www.loveofcalvary.org/devotional"},
+    {"name": "Sermons", "url": "https://www.loveofcalvary.org/sermons"},
+    {"name": "Events", "url": "https://www.loveofcalvary.org/events"},
+    {"name": "Blog", "url": "https://www.loveofcalvary.org/blog"},
+    {"name": "Media", "url": "https://www.loveofcalvary.org/media"},
+    {"name": "Contact", "url": "https://www.loveofcalvary.org/contact"},
+    {"name": "Sitemap", "url": "https://www.loveofcalvary.org/sitemap.html"}
+  ],
+  "sitemap_details": {
+    "home": "Welcome information, ministry vision, prayer requests, and daily highlights.",
+    "about": "The sitemap describes the About page as covering the ministry's mission, leadership, history, and core Christian beliefs. The publicly retrieved page text provides the general mission but does not confirm specific leadership names, a detailed history, or a full statement of beliefs; do not invent those.",
+    "ministries": "The sitemap lists youth, women's, children's, prayer, and community outreach programs. The wider site also describes Bible teaching, worship, discipleship, Gospel outreach, practical service, and pastoral guidance.",
+    "bible": "Read Old and New Testament chapters and Scripture verses.",
+    "study": "In-depth spiritual lessons, study guides, and study curriculum.",
+    "devotional": "Daily inspiration, meditations, Scripture thoughts, and prayers. The ministry describes devotionals as containing a Bible passage, reflection, prayer starter, and encouragement for Christian living.",
+    "sermons": "Audio and video sermons, Christian messages, and worship recordings.",
+    "events": "The events section promotes worship services, conferences, retreats, and festivals. The site gives recurring Sunday worship and fellowship times but no verified dates for upcoming one-off events.",
+    "blog": "Ministry articles, testimonies, and spiritual insights. The site sitemap lists 26 ministry article pages in the blog_articles collection.",
+    "media": "Photos, videos, worship-song recordings, and event highlights.",
+    "contact": "Contact and location information, worship timings, map/location information, and prayer-request guidance.",
+    "crawler_information": "The sitemap and robots pages describe public website sections and crawler/indexing rules; these are technical pages rather than ministry schedules or policies."
+  },
+  "devotionals": {
+    "description": "The ministry publishes daily Christian devotionals covering love, forgiveness, compassion, trust in God, prayer, spiritual growth, wisdom, Christian living, godly character, relationships, and biblical values.",
+    "format": "Each published devotional includes a short Bible passage, meaningful reflection, prayer starter, and encouragement for daily Christian living."
+  },
+  "bible_teaching": {
+    "topics": [
+      "God's compassionate love",
+      "Mercy and forgiveness",
+      "Faith and trust in God",
+      "Prayer and intercession",
+      "Daily Bible reading",
+      "Spiritual growth",
+      "Love and relationships",
+      "Wisdom and justice",
+      "Christian living",
+      "Godly character",
+      "Redemption and the blood of Jesus",
+      "Peace with God"
+    ]
+  },
+  "events": [
+    {
+      "name": "Sunday Morning Worship",
+      "time": "9:00 AM",
+      "status": "published_recurring_service",
+      "description": "Christian worship, biblical teaching, prayer, and fellowship."
+    },
+    {
+      "name": "Sunday Evening Fellowship",
+      "time": "6:00 PM",
+      "status": "published_recurring_service",
+      "description": "Evening Christian fellowship."
+    },
+    {
+      "name": "Easter Sunday Celebration",
+      "date": "2025-04-20",
+      "status": "past_event_published_in_website_schema",
+      "fee": "Free",
+      "description": "Special Easter celebration featuring worship, preaching, and community fellowship.",
+      "events_url": "https://www.loveofcalvary.org/events/easter-2025"
+    }
+  ],
+  "blog_articles": [
+    {"title": "Davidraj Message: Connect Through Faith and Prayer", "url": "https://www.loveofcalvary.org/blog/davidraj-message-connect-through-faith-and-prayer/", "summary": "Pastor David Raj's message on connecting with God through prayer, faith, and spiritual transformation."},
+    {"title": "Forest Officer Davidraj Christian Message - Faith, Creation & Ministry", "url": "https://www.loveofcalvary.org/blog/forest-officer-davidraj-christian-message/", "summary": "God's creation, stewardship, and living out Christian faith."},
+    {"title": "Daily Word of God: Bible Messages for Spiritual Encouragement", "url": "https://www.loveofcalvary.org/blog/daily-word-of-god-bible-messages/", "summary": "Daily Bible messages for spiritual strength, comfort, and faith."},
+    {"title": "Power of the Blood of Jesus in Christian Faith & Redemption", "url": "https://www.loveofcalvary.org/blog/power-of-the-blood-of-jesus-in-christian-faith/", "summary": "Biblical teaching on redemption, victory, forgiveness, and the blood of Jesus."},
+    {"title": "Peace with God for the World Through Faith in Jesus Christ", "url": "https://www.loveofcalvary.org/blog/peace-to-the-god-for-the-world-through-faith/", "summary": "Experiencing peace with God through faith in Jesus Christ."},
+    {"title": "Davidraj Christian Worship Song - Uplifting Gospel Worship & Praise", "url": "https://www.loveofcalvary.org/blog/davidraj-christian-worship-song/", "summary": "Davidraj Christian worship songs and Gospel praise."},
+    {"title": "Davidraj Prayer: Growing in Faith Through Prayer & Intercession", "url": "https://www.loveofcalvary.org/blog/davidraj-prayer-growing-in-faith-through-prayer/", "summary": "Growing in faith through prayer and biblical intercession."},
+    {"title": "Bible Prayer Gathering for Spiritual Growth and Faith", "url": "https://www.loveofcalvary.org/blog/bible-prayer-gathering-for-spiritual-growth-and-faith/", "summary": "Bible prayer gatherings for spiritual growth and fellowship."},
+    {"title": "Bible Reading for Today: Spiritual Growth and Faith", "url": "https://www.loveofcalvary.org/blog/bible-reading-for-today-spiritual-growth-and-faith/", "summary": "Daily Bible reading and Scripture reflections."},
+    {"title": "Best Bible Quotes for Daily Faith and Inspiration", "url": "https://www.loveofcalvary.org/blog/best-bible-quotes-for-daily-faith-and-inspiration/", "summary": "Bible quotes for daily Christian inspiration."},
+    {"title": "Bible Verses of the Day - Daily Scripture for Peace & Hope", "url": "https://www.loveofcalvary.org/blog/bible-verses-of-the-day/", "summary": "Daily Scripture for spiritual strength, peace, and hope."},
+    {"title": "Love of Calvary Bible Verses: Scriptures on God's Compassionate Love", "url": "https://www.loveofcalvary.org/blog/love-of-calvary-bible-verses/", "summary": "Scriptures on God's compassionate love, mercy, and forgiveness."},
+    {"title": "Christian Sermons in Chengalpattu - Biblical Teachings & Spiritual Growth", "url": "https://www.loveofcalvary.org/blog/christian-sermons-in-chengalpattu/", "summary": "Christian sermons and biblical teachings in Chengalpattu."},
+    {"title": "Church in Chengalpattu - Compassionate Love of Calvary Ministries", "url": "https://www.loveofcalvary.org/blog/church-in-chengalpattu/", "summary": "Christian fellowship, Sunday worship, and prayer in Chengalpattu."},
+    {"title": "Chengalpattu Church Ministry Updates & Community Outreach News", "url": "https://www.loveofcalvary.org/blog/chengalpattu-church-ministry-updates/", "summary": "Ministry updates, prayer meetings, and community outreach."},
+    {"title": "Love of Calvary in Chengalpattu - Transforming Lives Through Christ", "url": "https://www.loveofcalvary.org/blog/love-of-calvary-in-chengalpattu/", "summary": "The ministry mission and spiritual renewal in Chengalpattu."},
+    {"title": "Calvary in Chengalpattu - Gospel Devotionals for Faith and Spiritual Growth", "url": "https://www.loveofcalvary.org/blog/calvary-in-chengalpattu-gospel-devotionals-for-faith-and-spiritual-growth/", "summary": "Gospel devotionals and biblical teaching for spiritual growth."},
+    {"title": "Daily Gospel Devotional for Faith, Best Bible, and Compassion", "url": "https://www.loveofcalvary.org/blog/daily-gospel-devotional-for-faith-best-bible-and-compassion/", "summary": "Daily Gospel devotionals, Bible verses, and prayer reflections."},
+    {"title": "Christian Gospel Outreach for Faith, Hope, and Community Service", "url": "https://www.loveofcalvary.org/blog/christian-gospel-outreach-for-faith-hope-and-community-service/", "summary": "Gospel outreach combined with Scripture, sermons, and community service."},
+    {"title": "Christian Bible Lessons for Faith, Wisdom, and Justice", "url": "https://www.loveofcalvary.org/blog/christian-bible-lessons-for-faith-wisdom-and-justice/", "summary": "Bible lessons for faith, biblical wisdom, and justice."},
+    {"title": "Compassionate Love of Calvary Ministries | Bible", "url": "https://www.loveofcalvary.org/blog/compassionate-love-of-calvary-ministries-bible/", "summary": "Bible devotion, prayer, worship, and spiritual growth."},
+    {"title": "Compassionate Love of Calvary Ministries | Faith & Hope", "url": "https://www.loveofcalvary.org/blog/compassionate-love-of-calvary-ministries-faith-hope/", "summary": "Faith in God, prayer, service, and hope in Christ."},
+    {"title": "Christian Spiritual Growth Through Faith and the Bible", "url": "https://www.loveofcalvary.org/blog/christian-spiritual-growth-faith-bible/", "summary": "Practical wisdom from Scripture for spiritual growth, prayer, and faith."},
+    {"title": "Daily Bible Study and Prayer for Spiritual Growth", "url": "https://www.loveofcalvary.org/blog/daily-bible-study-spiritual-growth/", "summary": "Daily Bible study and prayer for faith and understanding."},
+    {"title": "Growing in Faith and Prayer Through God's Word", "url": "https://www.loveofcalvary.org/blog/growing-in-faith-and-prayer-through-gods-word/", "summary": "Growing in faith and intercessory prayer through God's Word."},
+    {"title": "Bible Teaching for Stronger Faith and Everyday Life", "url": "https://www.loveofcalvary.org/blog/bible-teaching-for-stronger-faith-and-everyday-life/", "summary": "Bible teaching for stronger faith, peace, and everyday Christian life."}
+  ],
+  "facts": [
+    "The official website is https://www.loveofcalvary.org/",
+    "The ministry is Compassionate Love of Calvary Ministries, also referred to as Love of Calvary.",
+    "It is a Christ-centered Christian ministry and church in Chengalpattu, Tamil Nadu.",
+    "The general email published in the website schema is contact@loveofcalvary.org.",
+    "The ministry contact page lists the phone number +91-8248373375.",
+    "The published general location is Chengalpattu, Tamil Nadu 603001, India.",
+    "Sunday Morning Worship is published at 9:00 AM.",
+    "Sunday Evening Fellowship is published at 6:00 PM.",
+    "The website provides Bible teaching, study, devotionals, sermons, worship, prayer, fellowship, events, media, and community outreach.",
+    "The ministry's mission is to share God's Word and bring hope through faith, love, compassion, and justice.",
+    "The chatbot can explain ministry information and website resources but does not submit prayer requests or claim to be a pastor.",
+    "If exact dates, policies, a final street address, or current event information are not confirmed on the website, direct the user to the official contact details."
+  ],
+  "faqs": [
+    {
+      "keywords": ["contact", "phone", "call", "telephone", "number"],
+      "answer": "You can contact Compassionate Love of Calvary Ministries at +91-8248373375 or email contact@loveofcalvary.org. The official website is https://www.loveofcalvary.org/contact"
+    },
+    {
+      "keywords": ["email", "mail", "write", "general inquiry", "inquiries"],
+      "answer": "The general email published on the ministry website is contact@loveofcalvary.org."
+    },
+    {
+      "keywords": ["address", "location", "where", "church", "directions", "street"],
+      "answer": "The general location is Chengalpattu, Tamil Nadu 603001, India. The website's schema mentions '123 Church Street,' but this should be confirmed directly with the ministry before travel."
+    },
+    {
+      "keywords": ["service time", "service times", "service timing", "timing service", "timings service", "timing", "timings", "schedule", "worship time", "sunday service", "church timing", "what time"],
+      "answer": "The ministry website publishes Sunday Morning Worship at 9:00 AM and Sunday Evening Fellowship at 6:00 PM. Its church-hours information separately lists Monday-Friday 8:00 AM-6:00 PM, Saturday 9:00 AM-4:00 PM, and Sunday 7:00 AM-1:00 PM. Since the Sunday evening fellowship time differs from the listed Sunday opening hours, please confirm the current schedule by calling +91-8248373375 or emailing contact@loveofcalvary.org before visiting. Website: https://www.loveofcalvary.org/contact"
+    },
+    {
+      "keywords": ["bible study", "bible", "scripture", "study", "old testament", "new testament", "bible chapter", "bible verse"],
+      "answer": "The website's Bible section provides Old and New Testament chapters and Scripture verses. The Study section offers in-depth spiritual lessons, guides, and study curriculum on Scripture, prayer, spiritual growth, faith, love, forgiveness, wisdom, Christian living, and justice. Visit https://www.loveofcalvary.org/bible and https://www.loveofcalvary.org/study."
+    },
+    {
+      "keywords": ["daily devotional", "devotional", "daily word"],
+      "answer": "Daily Christian devotionals include a short Bible passage, reflection, prayer starter, and encouragement for daily living. Visit https://www.loveofcalvary.org/devotional."
+    },
+    {
+      "keywords": ["sermon", "sermons", "message", "preaching", "worship song"],
+      "answer": "The Sermons section offers audio and video sermons, Christian messages, and worship recordings to encourage faith, explain Bible teachings, and support spiritual growth. Visit https://www.loveofcalvary.org/sermons or browse https://www.loveofcalvary.org/blog."
+    },
+    {
+      "keywords": ["event", "events", "meeting", "gathering", "easter"],
+      "answer": "Visit https://www.loveofcalvary.org/events for current gatherings. The website publishes Sunday worship and fellowship, and it also lists a past Easter Sunday Celebration for 20 April 2025."
+    },
+    {
+      "keywords": ["prayer request", "prayer", "pray for me", "intercession"],
+      "answer": "Thank you for sharing. Please send your prayer request to contact@loveofcalvary.org or call +91-8248373375 through the official ministry channels. This chat does not submit requests to a human prayer team."
+    },
+    {
+      "keywords": ["community service", "charity", "outreach", "help needy", "youth", "youth ministry", "women", "women ministry", "women's ministry", "children", "child", "kids", "children ministry", "children's ministry"],
+      "answer": "The sitemap lists youth, women's, children's, prayer, and community outreach programs. The ministry also describes Bible teaching, Christian fellowship, Gospel outreach, and practical community service, including serving people in need and meeting community needs across Tamil Nadu. Visit https://www.loveofcalvary.org/ministries."
+    },
+    {
+      "keywords": ["media", "gallery", "photos", "videos", "recordings"],
+      "answer": "The Media section is described as containing photos, videos, worship-song recordings, and event highlights. Visit https://www.loveofcalvary.org/media."
+    },
+    {
+      "keywords": ["blog", "article", "articles", "testimony", "testimonies"],
+      "answer": "The ministry blog contains articles, testimonies, and spiritual insights on Bible reading, faith, prayer, worship, devotionals, sermons, Gospel outreach, and community service. Browse all listed articles at https://www.loveofcalvary.org/blog."
+    },
+    {
+      "keywords": ["about", "mission", "vision", "belief", "beliefs", "history", "leadership"],
+      "answer": "Compassionate Love of Calvary Ministries describes its mission as sharing God's Word, encouraging faith, and promoting love, compassion, justice, spiritual growth, and service. The sitemap says the About page covers mission, leadership, history, and core Christian beliefs, but the public text available here does not confirm specific leader names or detailed history. Visit https://www.loveofcalvary.org/about."
+    },
+    {
+      "keywords": ["social media", "facebook", "instagram", "youtube", "twitter"],
+      "answer": "The website metadata lists Facebook at https://www.facebook.com/loveofcalvary, Instagram at https://www.instagram.com/loveofcalvary, Twitter at https://twitter.com/chengalpattu, and YouTube at https://www.youtube.com/channel/UCexample. The YouTube URL contains 'UCexample' and appears to be a placeholder, so confirm it with the ministry before using it."
+    },
+    {
+      "keywords": ["pastor", "pastor david raj", "davidraj", "david raj"],
+      "answer": "The ministry blog includes messages by Pastor David Raj, including a message on faith and prayer and a Christian message about faith, creation, and ministry."
+    },
+    {
+      "keywords": ["donate", "donation", "giving", "offering", "payment"],
+      "answer": "The ministry website does not provide a verified donation address or payment instructions in the public knowledge available here. Use the official contact details or website rather than sending money to an unverified account."
+    },
+    {
+      "keywords": ["open hours", "opening hours", "church hours", "office hours", "weekday", "saturday"],
+      "answer": "The website schema publishes Monday-Friday 8:00 AM-6:00 PM, Saturday 9:00 AM-4:00 PM, and Sunday 7:00 AM-1:00 PM. Sunday worship and fellowship are separately published as 9:00 AM and 6:00 PM. Confirm with the ministry before travel."
+    }
+  ]
+}
