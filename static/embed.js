@@ -13,5 +13,6 @@
     if (e.origin !== origin || !e.data || e.data.type !== 'calvary-chat') return;
     f.style.cssText = e.data.open ? opened : closed;
   });
-  document.body.appendChild(f);
+  function add(){document.body.appendChild(f)}
+  if (document.body) add(); else document.addEventListener('DOMContentLoaded', add);
 })();
